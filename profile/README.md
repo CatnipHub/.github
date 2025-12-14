@@ -29,6 +29,6 @@ Catnip聊天机器人应用接口的标准 ， 机器人开发
 | 要素 (Element) | 使用技術 (Technology) |
 | :---: | :--- |
 | **SignServer二次改良** | `Rust`, `C`, `ida x64` |
-| **LgrNTQQsignserver_v2** | `Go`, `CGO`, "ida x64" |
+| **LgrNTQQsignserver_v2** | `Go`, `CGO`, `ida x64` |
 | **SignServerHelper** | `Python` |
 | **QsignHook_unidbg二次改良** | `Python` |
